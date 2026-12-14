@@ -8,8 +8,8 @@ Actuarial science and AI student. I work on risk analysis and predictive modelin
 
 ## Education
 
-- **Licence d'Excellence en Actuariat et Intelligence Artificielle**
-- **Licence Fondamentale en Gestion**
+- **Bachelor's in Actuarial Science and Artificial Intelligence** (Licence d'Excellence)
+- **Bachelor's in Management** (Licence Fondamentale)
 
 ## Focus
 
